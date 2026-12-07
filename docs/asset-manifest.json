@@ -1,0 +1,54 @@
+[
+  {
+    "original": "미네르바.webp",
+    "path": "assets/images/minerva.webp"
+  },
+  {
+    "original": "알테나.webp",
+    "path": "assets/images/altena.webp"
+  },
+  {
+    "original": "리베르누스.webp",
+    "path": "assets/images/libernus.webp"
+  },
+  {
+    "original": "정온의 신전.webp",
+    "path": "assets/images/temple-minerva.webp"
+  },
+  {
+    "original": "홍염의 신전.webp",
+    "path": "assets/images/temple-altena.webp"
+  },
+  {
+    "original": "유운의 신전.webp",
+    "path": "assets/images/temple-libernus.webp"
+  },
+  {
+    "original": "첫 화해의 광장.webp",
+    "path": "assets/images/origin-minerva.webp"
+  },
+  {
+    "original": "끝없는 깃발의 광장.webp",
+    "path": "assets/images/origin-altena.webp"
+  },
+  {
+    "original": "열린 바람의 항구.webp",
+    "path": "assets/images/origin-libernus.webp"
+  },
+  {
+    "original": "백년의 원탁.webp",
+    "path": "assets/images/council.webp"
+  },
+  {
+    "original": "미네르바 테마곡.mp3",
+    "path": "assets/audio/minerva.mp3"
+  },
+  {
+    "original": "알테나 테마곡.mp3",
+    "path": "assets/audio/altena.mp3"
+  },
+  {
+    "original": "리베르누스 테마곡.mp3",
+    "path": "assets/audio/libernus.mp3"
+  }
+]
