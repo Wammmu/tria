@@ -174,3 +174,102 @@
  .no-script-notice{left:84px;font-size:12px;right:10px}
 }
 @media(prefers-reduced-motion:reduce){.portal-page *,.profile-dialog *{scroll-behavior:auto;transition:none!important}}
+
+/* Triarche: the three equal principles and their illustrated powers. */
+.portal-page .sidebar nav{margin-top:35px;gap:6px}
+.portal-page .sidebar nav a{padding-block:10px}
+.triarche-intro{display:grid;grid-template-columns:.85fr 1.3fr;gap:55px;align-items:start;margin:18px 0 40px}
+.triarche-intro h2{font-size:clamp(36px,4.3vw,58px);margin-top:14px}
+.triarche-lead{font:25px/1.8 var(--serif);color:#d5c393;margin-top:18px}
+.triarche-prose{font-size:14px;color:#b7c0b2;line-height:2}
+.triarche-prose p+p{margin-top:18px}
+.triarche-prose strong{font-weight:500;color:#ebdfbd}
+.principle-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.principle-card{background:#19211a;border:1px solid var(--line)}
+.principle-card>img{aspect-ratio:19/13;object-fit:contain;height:auto}
+.principle-card>div{padding:23px}
+.principle-card .eyebrow{font-size:9px}
+.principle-card h3{font:25px var(--serif);margin-top:11px}
+.principle-card h3>span{display:block;font:11px var(--sans);margin-top:10px;color:#d3c396}
+.principle-card div>p:not(.eyebrow){font-size:12px;line-height:1.9;color:#b3beac;margin-top:17px}
+.principle-card .text-link{font-size:11px;color:#d8c69a;margin-top:22px}
+.triarche-covenant{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;border-top:1px solid var(--line);padding-top:40px;margin-top:44px}
+.triarche-covenant blockquote{font:24px/2 var(--serif);margin:0;color:#e1d2ae}
+.triarche-covenant h3{font-size:15px;font-weight:400;color:#e3e6db}
+.triarche-covenant p{font-size:13px;color:#aebaa8;line-height:1.95;margin-top:16px}
+.triarche-covenant strong{font-weight:500;color:#e3d3af}
+.triarche-covenant .text-link{margin-top:22px;color:var(--gold);font-size:12px}
+.power-filters{display:flex;flex-wrap:wrap;gap:9px}
+.power-filters button{border:1px solid var(--line);background:#192219;color:#bbc4b4;padding:9px 17px;font-size:12px}
+.power-filters button span{font:11px Georgia,serif;color:#919d87;margin-left:10px}
+.power-filters button[aria-pressed="true"]{background:#cbb887;color:#111810;border-color:#cbb887}
+.power-filters button[aria-pressed="true"] span{color:#37402e}
+.power-summary{color:#97a38f;font-size:11px;margin:17px 0}
+.power-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.power-tile,.profile-power-tile{display:block;padding:0;width:100%;text-align:left;background:#192119;border:1px solid var(--line);color:var(--text);font:inherit;transition:border-color .2s,transform .2s}
+.power-tile:hover,.profile-power-tile:hover{border-color:var(--gold);transform:translateY(-3px)}
+.power-tile>img,.profile-power-tile>img{aspect-ratio:19/13;height:auto;object-fit:contain}
+.power-tile-meta{display:block;padding:18px}
+.power-tile .eyebrow{display:block;font-size:9px}
+.power-tile-title{display:block;font:21px/1.5 var(--serif);margin-top:7px}
+.power-tile-caption{display:block;color:#aebaa4;font-size:12px;line-height:1.85;margin-top:10px}
+.power-tile-open{display:block;color:var(--gold);font-size:10px;margin-top:17px}
+.power-pagination{display:flex;justify-content:center;align-items:center;gap:26px;margin-top:30px;padding-block:12px}
+.power-pagination button,.power-viewer-nav button{border:1px solid var(--line);background:#1c261b;color:#ddcfad;padding:9px 15px;font-size:12px}
+.power-pagination button:disabled{opacity:.4;cursor:default}
+.power-pagination span,.power-viewer-nav span{font:13px Georgia,serif;color:#b9b9a5}
+.profile-powers{border-top:1px solid var(--line);padding-top:24px;margin-top:26px}
+.profile-powers h3{font-size:12px;color:var(--gold);font-weight:400;margin-bottom:12px}
+.profile-power-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.profile-power-tile .power-tile-meta{padding:7px}
+.profile-power-tile .power-tile-title{font:10px/1.6 var(--sans);margin:0}
+#profile-all-powers{background:none;border:0;color:var(--gold);padding:10px 0 0;font-size:11px;text-align:left;line-height:1.8}
+.power-lightbox{width:min(1248px,calc(100vw - 32px));max-width:none;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);padding:0;border:1px solid #8e805f;background:#101711;color:var(--text);overflow-y:auto;box-shadow:0 25px 100px #000c}
+.power-lightbox::backdrop{background:#020603e8;backdrop-filter:blur(8px)}
+.power-viewer{padding:17px 20px 20px}
+.power-viewer-head{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:15px}
+.power-viewer-head .eyebrow{font-size:10px;letter-spacing:.12em}
+.power-viewer-head button{background:#283023;border:1px solid var(--line);width:38px;height:38px;font-size:27px;line-height:1;flex:none}
+#power-lightbox-image{width:100%;height:auto;max-height:calc(100vh - 245px);max-height:calc(100dvh - 245px);min-height:150px;object-fit:contain;background:#0b100c}
+.power-viewer-caption{padding-top:16px;text-align:center}
+.power-viewer-caption h2{font-size:24px}
+.power-viewer-caption p{color:#aebaa6;font-size:12px;margin-top:8px}
+.power-viewer-nav{display:flex;align-items:center;justify-content:center;gap:30px;margin-top:17px}
+#power-image-status{text-align:center}
+@media(max-width:1100px){
+ .triarche-intro{gap:30px;grid-template-columns:1fr 1.2fr}
+ .principle-grid{gap:13px}
+ .principle-card>div{padding:17px}
+ .principle-card h3{font-size:22px}
+ .triarche-covenant{gap:28px;grid-template-columns:1fr}
+ .power-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .portal-page .sidebar nav{margin-top:22px;gap:5px}
+ .portal-page .sidebar nav a{padding-block:8px}
+ .triarche-intro{grid-template-columns:1fr;gap:23px;margin-bottom:25px}
+ .triarche-intro h2{font-size:36px}
+ .triarche-lead{font-size:22px;margin-top:10px}
+ .triarche-prose{font-size:12px}
+ .principle-grid{grid-template-columns:1fr;gap:20px}
+ .principle-card>div{padding:20px}
+ .triarche-covenant{margin-top:28px;padding-top:26px;gap:22px}
+ .triarche-covenant blockquote{font-size:19px;line-height:2}
+ .triarche-covenant h3{font-size:14px}
+ .triarche-covenant p{font-size:12px}
+ .power-filters{gap:6px}
+ .power-filters button{font-size:11px;padding:8px 10px}
+ .power-filters button span{margin-left:5px}
+ .power-grid{grid-template-columns:1fr;gap:18px}
+ .power-tile-meta{padding:17px}
+ .power-pagination{gap:13px}
+ .power-pagination button{padding:8px 11px;font-size:11px}
+ .power-lightbox{width:calc(100vw - 16px);max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px)}
+ .power-viewer{padding:10px 10px 17px}
+ .power-viewer-head{gap:10px}
+ .power-viewer-head .eyebrow{font-size:9px}
+ #power-lightbox-image{max-height:calc(100vh - 260px);max-height:calc(100dvh - 260px)}
+ .power-viewer-caption h2{font-size:22px}
+ .power-viewer-caption p{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.power-tile,.profile-power-tile{transition:none}}

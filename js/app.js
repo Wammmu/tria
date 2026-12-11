@@ -13,7 +13,7 @@
   }
 
   // One selected view occupies the content pane; other sections leave the layout.
-  const viewNames = {intro:'서막',world:'세계관',goddesses:'세 여신',sanctuaries:'성역',council:'삼여신 회의'};
+  const viewNames = {intro:'서막',triarche:'트리아르케',world:'세계관',goddesses:'세 여신',powers:'권능',sanctuaries:'성역',council:'삼여신 회의'};
   const main = $('#main');
   function showView(id, focus = false) {
     if (!Object.hasOwn(viewNames,id)) id = 'intro';
@@ -109,6 +109,7 @@
     $('#profile-chat').innerHTML=url
       ? `<a class="button primary" href="${escape(url)}" target="_blank" rel="noopener noreferrer">${c.name}와 대화하기 <span aria-hidden="true">↗</span></a><p>외부 캐릭터 채팅이 새 탭에서 열립니다.</p>`
       : '<button class="button disabled" type="button" disabled>캐릭터 채팅 준비 중</button><p>여신의 이야기를 준비하고 있어요. 채팅은 곧 이어집니다.</p>';
+    window.TRIA_POWERS_UI?.profile(c.id);
     openPlayer(false);
     if(!dialog.open) dialog.showModal();
     dialog.scrollTop=0;
@@ -118,6 +119,12 @@
   }
   document.querySelectorAll('[data-character]').forEach(button=>button.addEventListener('click',()=>openProfile(button.dataset.character,button)));
   $('#profile-close').addEventListener('click',()=>dialog.close());
+  $('#profile-all-powers').addEventListener('click',()=>{
+    profileTrigger=null;
+    dialog.close();
+    if(location.hash !== '#powers') history.pushState(null,'','#powers');
+    showView('powers',true);
+  });
   dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});
   dialog.addEventListener('close',()=>{if(profileTrigger)profileTrigger.focus({preventScroll:true});});
   // Native dialog handles Escape and focus trapping. Only the dedicated link navigates out.
